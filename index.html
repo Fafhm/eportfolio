@@ -204,7 +204,7 @@ footer :focus-visible{outline-color:var(--yellow)}
       <div>
         <h1 id="home-title">Fahmi Farihin Afham bin Razif Fahmi</h1>
         <div class="intro">
-          <p data-draft>I am a CS-ST student learning to build Android apps with Kotlin and Jetpack Compose. This portfolio follows my work in Mobile Programming, from my first screen to a flood-reporting app that uses a database, the cloud, live weather data and GPS. My goal is to understand each part well enough to explain it, change it and build it again on my own.</p>
+          <p>I am a CS-ST student learning to build Android apps with Kotlin and Jetpack Compose. This portfolio follows my work in Mobile Programming, from my first screen to a flood-reporting app that uses a database, the cloud, live weather data and GPS. My goal is to understand each part well enough to explain it, change it and build it again on my own.</p>
         </div>
         <dl class="profile">
           <dt>Matric no.</dt><dd>A211017</dd>
@@ -257,7 +257,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab1-title">Lab 1: UI</h3>
             <p>Building static screens with Jetpack Compose: text, images, rows, columns and spacing.</p>
             <h4>Reflection</h4>
-            <p data-draft>This lab changed how I think about screens, because in Compose I describe the interface in Kotlin instead of placing views in XML. I learned to build a layout from small composables and to control it with modifiers. Those small pieces later became the shared header and scaffold in Banjir Watch.</p>
+            <p>Kotlin was new to me, and building an app while learning it helped me understand it. The UI part made sense quickly because I already had some basics in web development.</p>
           </div>
           <div class="shots" data-shots="lab1" hidden></div>
         </article>
@@ -274,7 +274,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab2-title">Lab 2: Interaction</h3>
             <p>Making the interface respond to taps and typing by using Compose state.</p>
             <h4>Reflection</h4>
-            <p data-draft>I learned that the screen redraws when its state changes, so I update the data and not the view. The part that needed the most care was deciding what to remember, and where to keep it. The same idea now drives the station search box and the expanding station cards in my app.</p>
+            <p>I learned that planning the interaction matters, especially when you have a target audience such as mobile users. The interaction can make an app useful or useless.</p>
           </div>
           <div class="shots" data-shots="lab2" hidden></div>
         </article>
@@ -291,7 +291,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab3-title">Lab 3: Material Design</h3>
             <p>Applying Material Design 3 with a theme, colours, typography, cards and simple animation.</p>
             <h4>Reflection</h4>
-            <p data-draft>Working with a theme taught me to pick colours for their meaning and not just their looks. In a flood app, the colour of a card has to tell people how serious the water level is before they read the number. Using one theme also kept every screen consistent as the app grew.</p>
+            <p>The theme is an important part of UI/UX. Importing theme colours was new to me, and it was an eye-opening experience to think about which colours suit the app I am making.</p>
           </div>
           <div class="shots" data-shots="lab3" hidden></div>
         </article>
@@ -308,7 +308,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab4-title">Lab 4: Navigation</h3>
             <p>Connecting several screens with Navigation Compose and sharing data through a ViewModel.</p>
             <h4>Reflection</h4>
-            <p data-draft>I learned to keep all the routes in one place and pass simple callbacks to each screen, so a screen does not need to know where it leads. Sharing one ViewModel meant the report typed in the form was still there on the preview screen. Managing the back stack showed me how much a small navigation mistake can confuse a user.</p>
+            <p>Keeping the routing in a single file is a good way to keep the code tidy and reduce spaghetti code. It also makes it easy for me to change things when I want to add new screens.</p>
           </div>
           <div class="shots" data-shots="lab4" hidden></div>
         </article>
@@ -325,7 +325,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab5-title">Lab 5: Room</h3>
             <p>Saving data on the phone with a Room database, using an entity, a DAO and a repository.</p>
             <h4>Reflection</h4>
-            <p data-draft>Before this lab, everything typed into the app was lost when it closed. Room taught me to separate the table, the queries and the screen, and to use Flow so the list updates by itself after a change. Offline storage matters for a flood app, because the connection may fail when people need it most.</p>
+            <p>I learned that Room is a good way to store data in a local database when an app does not need a cloud database.</p>
           </div>
           <div class="shots" data-shots="lab5" hidden></div>
         </article>
@@ -353,9 +353,9 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h4>What it does</h4>
             <p>A multi-screen Android app for checking river stations, seeing how serious each water level is, and filling in a flood report.</p>
             <h4>Problem statement</h4>
-            <p data-draft>River levels can rise quickly in flood-prone areas, and residents often find out too late to prepare. Banjir Watch gives the community one place to check river levels and report what they see.</p>
+            <p>River levels can rise quickly in flood-prone areas, and residents often find out too late to prepare. Banjir Watch gives the community one place to check river levels and report what they see.</p>
             <h4>Lessons learned</h4>
-            <p data-draft>I learned to plan how screens connect before writing them. Keeping one shared ViewModel solved the problem of passing a half-finished report from the form to the preview. I also saw that a clear status such as Alert or Danger is more useful to people than a number alone.</p>
+            <p>By the end of Project 1, Banjir Watch was already complete apart from the API, and I could see the potential it has.</p>
             <span class="btn off" data-link="project1Github">View on GitHub (link coming soon)</span>
           </div>
         </div>
@@ -379,9 +379,9 @@ footer :focus-visible{outline-color:var(--yellow)}
               <li>Uses GPS to find the nearest river station</li>
             </ul>
             <h4>Problem statement</h4>
-            <p data-draft>A flood report only helps if neighbours can see it straight away, and if it fits with the weather and the river nearest to them. Project 2 connects Banjir Watch to the cloud, live forecasts and GPS so that people can act earlier.</p>
+            <p>A flood report only helps if neighbours can see it straight away, and if it fits with the weather and the river nearest to them. Project 2 connects Banjir Watch to the cloud, live forecasts and GPS so that people can act earlier.</p>
             <h4>Lessons learned</h4>
-            <p data-draft>I learned to choose where data belongs: personal reports stay in Room, and shared reports go to Firestore. Working with an API and GPS taught me to plan for loading, missing permission and no connection, not only for success. Keeping that work in repositories made the code easier to explain and change.</p>
+            <p>Connecting the API and GPS taught me how important they are for getting the exact data I need, especially because Banjir Watch depends on them.</p>
             <span class="btn off" data-link="project2Github">View on GitHub (link coming soon)</span>
           </div>
         </div>
@@ -394,7 +394,7 @@ footer :focus-visible{outline-color:var(--yellow)}
   <section class="reflection" id="reflection" aria-labelledby="reflection-title">
     <div class="wrap">
       <h2 id="reflection-title">Reflection and learning journey</h2>
-      <p class="body" data-draft>In Lab 1 I was arranging text and images on a single screen. By Project 2, the same app had seven screens, a local database, a shared cloud feed, a live weather forecast and GPS. The biggest challenge was understanding how data travels from Room, Firestore or the API, through a repository and the ViewModel, to the screen. Working on SDG 13 gave that effort a purpose, because an earlier warning gives a family more time to move their belongings and get to safety.</p>
+      <p class="body">Overall, I think these labs and projects have opened up a possible career in mobile development for me. I also think the app can help notify the community about floods. The main idea is for people to look up places or routes that are flooding, so they can avoid getting stuck in the flood.</p>
     </div>
   </section>
 
@@ -441,7 +441,7 @@ footer :focus-visible{outline-color:var(--yellow)}
         </div>
         <div>
           <h3>AI assistance</h3>
-          <p data-draft>I used Claude, an AI assistant by Anthropic, during this course. It helped write and explain the Firestore, GPS and weather API code in Project 2, prepared study notes on how the app works, and generated this page with draft text that I edited.</p>
+          <p>I used Claude, an AI assistant by Anthropic, during this course. It helped write and explain the Firestore, GPS and weather API code in Project 2, prepared study notes on how the app works, and generated this page, including the introduction and problem statements. The reflections are my own, and Claude tidied their grammar.</p>
         </div>
         <div>
           <h3>Lab and project files</h3>
