@@ -257,7 +257,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab1-title">Lab 1: UI</h3>
             <p>Building static screens with Jetpack Compose: text, images, rows, columns and spacing.</p>
             <h4>Reflection</h4>
-            <p>Kotlin was new to me, and building an app while learning it helped me understand it. The UI part made sense quickly because I already had some basics in web development.</p>
+            <p>Kotlin was new to me, and building an app while learning it helped me understand it. The UI part made sense quickly because I already had some basics in web development, but the syntax is different. My practice file from October, which greets Charles Leclerc, uses curly braces after Image where Compose needs round brackets, because the picture and its size are settings. My Inventory file from December still has a curly brace in the wrong place, so brackets are something I need to keep practising, not something I finished in Lab 1.</p>
           </div>
           <div class="shots" data-shots="lab1" hidden></div>
         </article>
@@ -274,7 +274,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab2-title">Lab 2: Interaction</h3>
             <p>Making the interface respond to taps and typing by using Compose state.</p>
             <h4>Reflection</h4>
-            <p>I learned that planning the interaction matters, especially when you have a target audience such as mobile users. The interaction can make an app useful or useless.</p>
+            <p>Looking back at my Tip Calculator practice file, I can see that the tip is calculated, but the Text that should show it always says "$0.00". A user can type a bill amount and the tip on the screen will not change, because a Text only shows the value we give it. This fits what I learned in this lab: planning the interaction matters, especially for a target audience such as mobile users, because it can make an app useful or useless. In Banjir Watch, a flood report goes from a form to a preview before it is submitted, so people can check it first, because a wrong water level could mislead the community.</p>
           </div>
           <div class="shots" data-shots="lab2" hidden></div>
         </article>
@@ -291,7 +291,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab3-title">Lab 3: Material Design</h3>
             <p>Applying Material Design 3 with a theme, colours, typography, cards and simple animation.</p>
             <h4>Reflection</h4>
-            <p>The theme is an important part of UI/UX. Importing theme colours was new to me, and it was an eye-opening experience to think about which colours suit the app I am making.</p>
+            <p>The theme is an important part of UI/UX, and importing theme colours was new to me. It was an eye-opening experience to think about which colours suit the app I am making. In Banjir Watch there are two kinds of colour: the theme colours give the app its look, but the status colours give a warning. Normal is green, Alert is yellow, Warning is orange and Danger is red, and the status name is shown too, so people can quickly see how serious the river level is. For a flood app, I think choosing a colour is also about safety, not only about making it look nice.</p>
           </div>
           <div class="shots" data-shots="lab3" hidden></div>
         </article>
@@ -308,7 +308,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab4-title">Lab 4: Navigation</h3>
             <p>Connecting several screens with Navigation Compose and sharing data through a ViewModel.</p>
             <h4>Reflection</h4>
-            <p>Keeping the routing in a single file is a good way to keep the code tidy and reduce spaghetti code. It also makes it easy for me to change things when I want to add new screens.</p>
+            <p>Keeping the routing in a single file is a good way to keep the code tidy and reduce spaghetti code, and it makes it easy to change things when I want to add new screens. My Cupcake practice is unfinished: it has routes for three screens, but no navigate() call to move between them. Banjir Watch has both in AppNavigation.kt, so a person can go from Home to the flood report form in one tap. I built it with a lot of help from AI, so I want to be able to explain each route myself, not only have an app that works.</p>
           </div>
           <div class="shots" data-shots="lab4" hidden></div>
         </article>
@@ -325,7 +325,7 @@ footer :focus-visible{outline-color:var(--yellow)}
             <h3 id="lab5-title">Lab 5: Room</h3>
             <p>Saving data on the phone with a Room database, using an entity, a DAO and a repository.</p>
             <h4>Reflection</h4>
-            <p>I learned that Room is a good way to store data in a local database when an app does not need a cloud database.</p>
+            <p>I learned that Room is a good way to store data in a local database when an app does not need a cloud database. In Banjir Watch, Room keeps the reports I submit on the phone, so I can still read them offline, which is useful if the internet is down during a flood. When I answered practice questions on 24 December, I missed that the Room version must go up after a table changes. My own app already had an example of this: its database went to version 2 after firestoreId was added to the reports table. AI helped me write much of that code, so this showed me that having working code is not the same as understanding it.</p>
           </div>
           <div class="shots" data-shots="lab5" hidden></div>
         </article>
@@ -441,7 +441,8 @@ footer :focus-visible{outline-color:var(--yellow)}
         </div>
         <div>
           <h3>AI assistance</h3>
-          <p>I used Claude, an AI assistant by Anthropic, during this course. It helped write and explain the Firestore, GPS and weather API code in Project 2, prepared study notes on how the app works, and generated this page, including the introduction and problem statements. The reflections are my own, and Claude tidied their grammar.</p>
+          <p>I used Claude, an AI assistant by Anthropic, during this course. It helped write and explain the Firestore, GPS and weather API code in Project 2, prepared study notes on how the app works, and generated this page, including the introduction and problem statements. I also used AI to write much of the other app code. For the lab reflections, 
+             Claude tidied the grammar of the reflections.</p>
         </div>
         <div>
           <h3>Lab and project files</h3>
